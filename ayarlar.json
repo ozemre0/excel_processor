@@ -1,0 +1,8 @@
+{
+  "input_file": "giris.xlsx",
+  "output_prefix": "cikis",
+  "sheet": 0,
+  "sort_by": ["puan"],
+  "ascending": ["false"],
+  "top": null
+}

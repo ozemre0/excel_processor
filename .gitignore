@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+build/
+dist/
+*.spec
+
+package_windows/
+package_macos/
+
+excel_files/
+bireysel/
+takim/
+
+*.xlsx
+~$*.xlsx
